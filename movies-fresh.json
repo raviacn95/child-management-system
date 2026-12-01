@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T17:53:31.349Z",
+  "generatedAt": "2026-12-01T05:48:10.918Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -256,25 +256,17 @@
       "tmdbId": 1765072
     },
     {
-      "id": "wd-Q133852597",
-      "qid": "Q133852597",
-      "title": "The Whisper Man",
+      "id": "wd-Q133273688",
+      "qid": "Q133273688",
+      "title": "Primetime",
       "year": 2026,
-      "released": "2026-08-28",
+      "released": "2026-09-05",
       "lang": "en",
       "india": false,
       "sitelinks": 24,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
+      "providers": [],
       "providersSource": "tmdb",
-      "tmdbId": 860508,
-      "watchIds": {
-        "netflix": "81278442"
-      }
+      "tmdbId": 1375441
     },
     {
       "id": "wd-Q123740702",
@@ -357,6 +349,10 @@
       "india": true,
       "sitelinks": 8,
       "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        },
         {
           "platformId": "sonyliv",
           "kind": "stream"
@@ -1115,5 +1111,5 @@
       "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-11-29T17:53:31.349Z"
+  "providersCheckedAt": "2026-12-01T05:48:10.918Z"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T05:48:10.918Z",
+  "generatedAt": "2026-12-03T02:22:04.391Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -12,7 +12,7 @@
       "released": "2026-11-08",
       "lang": "hi",
       "india": true,
-      "sitelinks": 19,
+      "sitelinks": 20,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 656908
@@ -82,7 +82,7 @@
       "released": "2026-10-12",
       "lang": "en",
       "india": false,
-      "sitelinks": 25,
+      "sitelinks": 26,
       "providers": [
         {
           "platformId": "appletv",
@@ -120,7 +120,7 @@
       "title": "Digger",
       "year": 2026,
       "released": "2026-10-01",
-      "lang": "en",
+      "lang": "es",
       "india": false,
       "sitelinks": 32,
       "providers": [],
@@ -135,7 +135,7 @@
       "released": "2026-10-01",
       "lang": "en",
       "india": false,
-      "sitelinks": 24,
+      "sitelinks": 25,
       "providers": [
         {
           "platformId": "appletv",
@@ -175,7 +175,7 @@
       "released": "2026-09-24",
       "lang": "en",
       "india": false,
-      "sitelinks": 26,
+      "sitelinks": 27,
       "providers": [
         {
           "platformId": "appletv",
@@ -362,28 +362,6 @@
       "tmdbId": 1709391
     },
     {
-      "id": "wd-Q140836374",
-      "qid": "Q140836374",
-      "title": "DC",
-      "year": 2026,
-      "released": "2026-08-07",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "sonyliv",
-          "kind": "stream"
-        },
-        {
-          "platformId": "sunnxt",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1479832
-    },
-    {
       "id": "wd-Q113244935",
       "qid": "Q113244935",
       "title": "Spider-Man: Brand New Day",
@@ -411,7 +389,10 @@
         }
       ],
       "providersSource": "tmdb",
-      "tmdbId": 969681
+      "tmdbId": 969681,
+      "watchIds": {
+        "netflix": "82647423"
+      }
     },
     {
       "id": "wd-Q106392679",
@@ -1062,6 +1043,24 @@
       "tmdbId": 1069567
     },
     {
+      "id": "wd-Q120188867",
+      "qid": "Q120188867",
+      "title": "Ustaad Bhagat Singh",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 868668
+    },
+    {
       "id": "wd-Q136759525",
       "qid": "Q136759525",
       "title": "Chatha Pacha: The Ring of Rowdies",
@@ -1111,5 +1110,5 @@
       "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-01T05:48:10.918Z"
+  "providersCheckedAt": "2026-12-03T02:22:04.391Z"
 }

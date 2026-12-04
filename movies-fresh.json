@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T02:22:04.391Z",
+  "generatedAt": "2026-12-04T04:19:46.670Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -256,19 +256,6 @@
       "tmdbId": 1765072
     },
     {
-      "id": "wd-Q133273688",
-      "qid": "Q133273688",
-      "title": "Primetime",
-      "year": 2026,
-      "released": "2026-09-05",
-      "lang": "en",
-      "india": false,
-      "sitelinks": 24,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1375441
-    },
-    {
       "id": "wd-Q123740702",
       "qid": "Q123740702",
       "title": "Toxic: A Fairy Tale for Grown-Ups",
@@ -504,6 +491,19 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 847742
+    },
+    {
+      "id": "wd-Q134548431",
+      "qid": "Q134548431",
+      "title": "La bola negra",
+      "year": 2026,
+      "released": "2026-05-21",
+      "lang": "es",
+      "india": false,
+      "sitelinks": 25,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1422041
     },
     {
       "id": "wd-Q112040381",
@@ -1079,19 +1079,6 @@
       "tmdbId": 1439594
     },
     {
-      "id": "wd-Q137805148",
-      "qid": "Q137805148",
-      "title": "Not a Hero",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1616166
-    },
-    {
       "id": "wd-Q138504859",
       "qid": "Q138504859",
       "title": "Accused",
@@ -1108,7 +1095,20 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1389149
+    },
+    {
+      "id": "wd-Q137805148",
+      "qid": "Q137805148",
+      "title": "Not a Hero",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1616166
     }
   ],
-  "providersCheckedAt": "2026-12-03T02:22:04.391Z"
+  "providersCheckedAt": "2026-12-04T04:19:46.670Z"
 }

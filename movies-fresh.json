@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:53:29.771Z",
+  "generatedAt": "2026-12-04T22:31:11.960Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -113,24 +113,6 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1269325
-    },
-    {
-      "id": "wd-Q141610759",
-      "qid": "Q141610759",
-      "title": "Baththa",
-      "year": 2026,
-      "released": "2026-10-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1515692
     },
     {
       "id": "wd-Q129677718",
@@ -576,6 +558,19 @@
       }
     },
     {
+      "id": "wd-Q139665854",
+      "qid": "Q139665854",
+      "title": "Krishnavataram Part 1: The Heart",
+      "year": 2026,
+      "released": "2026-05-07",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1673393
+    },
+    {
       "id": "wd-Q126405648",
       "qid": "Q126405648",
       "title": "The Sheep Detectives",
@@ -861,7 +856,7 @@
       "released": "2026-01-24",
       "lang": "en",
       "india": false,
-      "sitelinks": 28,
+      "sitelinks": 29,
       "providers": [
         {
           "platformId": "zee5",
@@ -1066,6 +1061,19 @@
       "tmdbId": 868668
     },
     {
+      "id": "wd-Q137805148",
+      "qid": "Q137805148",
+      "title": "Not a Hero",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1616166
+    },
+    {
       "id": "wd-Q136759525",
       "qid": "Q136759525",
       "title": "Chatha Pacha: The Ring of Rowdies",
@@ -1082,19 +1090,6 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1439594
-    },
-    {
-      "id": "wd-Q137805148",
-      "qid": "Q137805148",
-      "title": "Not a Hero",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1616166
     },
     {
       "id": "wd-Q138504859",
@@ -1115,5 +1110,5 @@
       "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-04T14:53:29.771Z"
+  "providersCheckedAt": "2026-12-04T22:31:11.960Z"
 }

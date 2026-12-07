@@ -1,9 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:32:34.900Z",
+  "generatedAt": "2026-12-07T22:54:27.105Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
+    {
+      "id": "wd-Q140471519",
+      "qid": "Q140471519",
+      "title": "Eetha",
+      "year": 2026,
+      "released": "2026-12-04",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 5,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1489396
+    },
     {
       "id": "wd-Q135196186",
       "qid": "Q135196186",
@@ -115,24 +128,6 @@
       "tmdbId": 1269325
     },
     {
-      "id": "wd-Q141610759",
-      "qid": "Q141610759",
-      "title": "Baththa",
-      "year": 2026,
-      "released": "2026-10-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1515692
-    },
-    {
       "id": "wd-Q129677718",
       "qid": "Q129677718",
       "title": "Digger",
@@ -210,6 +205,19 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1263337
+    },
+    {
+      "id": "wd-Q136524973",
+      "qid": "Q136524973",
+      "title": "I Play Rocky",
+      "year": 2026,
+      "released": "2026-09-12",
+      "lang": "en",
+      "india": false,
+      "sitelinks": 25,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1286656
     },
     {
       "id": "wd-Q140897986",
@@ -659,27 +667,6 @@
       }
     },
     {
-      "id": "wd-Q132672651",
-      "qid": "Q132672651",
-      "title": "Apex",
-      "year": 2026,
-      "released": "2026-04-24",
-      "lang": "en",
-      "india": false,
-      "sitelinks": 24,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1318447,
-      "watchIds": {
-        "netflix": "81763251"
-      }
-    },
-    {
       "id": "wd-Q134611972",
       "qid": "Q134611972",
       "title": "The Devil Wears Prada 2",
@@ -1066,19 +1053,6 @@
       "tmdbId": 868668
     },
     {
-      "id": "wd-Q137805148",
-      "qid": "Q137805148",
-      "title": "Not a Hero",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1616166
-    },
-    {
       "id": "wd-Q136759525",
       "qid": "Q136759525",
       "title": "Chatha Pacha: The Ring of Rowdies",
@@ -1095,6 +1069,19 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1439594
+    },
+    {
+      "id": "wd-Q137805148",
+      "qid": "Q137805148",
+      "title": "Not a Hero",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1616166
     },
     {
       "id": "wd-Q138504859",
@@ -1115,5 +1102,5 @@
       "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-07T08:32:34.900Z"
+  "providersCheckedAt": "2026-12-07T22:54:27.105Z"
 }

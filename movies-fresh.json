@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T22:54:27.105Z",
+  "generatedAt": "2026-12-09T11:27:16.483Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -133,7 +133,7 @@
       "title": "Digger",
       "year": 2026,
       "released": "2026-10-01",
-      "lang": "es",
+      "lang": "en",
       "india": false,
       "sitelinks": 32,
       "providers": [],
@@ -263,7 +263,7 @@
       "released": "2026-09-10",
       "lang": "en",
       "india": false,
-      "sitelinks": 25,
+      "sitelinks": 26,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1755291
@@ -382,7 +382,7 @@
       "released": "2026-07-29",
       "lang": "en",
       "india": false,
-      "sitelinks": 56,
+      "sitelinks": 57,
       "providers": [
         {
           "platformId": "netflix",
@@ -419,6 +419,24 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1204680
+    },
+    {
+      "id": "wd-Q135913838",
+      "qid": "Q135913838",
+      "title": "Dhamaal 4",
+      "year": 2026,
+      "released": "2026-07-10",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 6,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1303331
     },
     {
       "id": "wd-Q131760998",
@@ -686,19 +704,6 @@
       "watchIds": {
         "appletv": "movie/umc.cmc.35h034299h2gv3oha94mx52uz"
       }
-    },
-    {
-      "id": "wd-Q138948459",
-      "qid": "Q138948459",
-      "title": "Persimmon of My Love",
-      "year": 2026,
-      "released": "2026-04-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1586092
     },
     {
       "id": "wd-Q133172723",
@@ -1102,5 +1107,5 @@
       "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-07T22:54:27.105Z"
+  "providersCheckedAt": "2026-12-09T11:27:16.483Z"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:27:16.483Z",
+  "generatedAt": "2026-12-10T03:05:39.854Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -16,6 +16,19 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1489396
+    },
+    {
+      "id": "wd-Q135713425",
+      "qid": "Q135713425",
+      "title": "Focker-in-Law",
+      "year": 2026,
+      "released": "2026-11-25",
+      "lang": "en",
+      "india": false,
+      "sitelinks": 25,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1400336
     },
     {
       "id": "wd-Q135196186",
@@ -128,12 +141,30 @@
       "tmdbId": 1269325
     },
     {
+      "id": "wd-Q141610759",
+      "qid": "Q141610759",
+      "title": "Baththa",
+      "year": 2026,
+      "released": "2026-10-01",
+      "lang": "",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1515692
+    },
+    {
       "id": "wd-Q129677718",
       "qid": "Q129677718",
       "title": "Digger",
       "year": 2026,
       "released": "2026-10-01",
-      "lang": "en",
+      "lang": "es",
       "india": false,
       "sitelinks": 32,
       "providers": [],
@@ -263,7 +294,7 @@
       "released": "2026-09-10",
       "lang": "en",
       "india": false,
-      "sitelinks": 26,
+      "sitelinks": 27,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1755291
@@ -771,27 +802,6 @@
       }
     },
     {
-      "id": "wd-Q124355470",
-      "qid": "Q124355470",
-      "title": "Peaky Blinders: The Immortal Man",
-      "year": 2026,
-      "released": "2026-03-06",
-      "lang": "en",
-      "india": false,
-      "sitelinks": 24,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 875828,
-      "watchIds": {
-        "netflix": "81319485"
-      }
-    },
-    {
       "id": "wd-Q138381591",
       "qid": "Q138381591",
       "title": "The Kerala Story 2: Goes Beyond",
@@ -1087,25 +1097,7 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1616166
-    },
-    {
-      "id": "wd-Q138504859",
-      "qid": "Q138504859",
-      "title": "Accused",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-09T11:27:16.483Z"
+  "providersCheckedAt": "2026-12-10T03:05:39.854Z"
 }

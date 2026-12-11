@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:16:20.548Z",
+  "generatedAt": "2026-12-11T09:17:23.591Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -16,6 +16,19 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1489396
+    },
+    {
+      "id": "wd-Q139665861",
+      "qid": "Q139665861",
+      "title": "Maatrubhumi: May War Rest in Peace",
+      "year": 2026,
+      "released": "2026-12-04",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 4,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1475768
     },
     {
       "id": "wd-Q135713425",
@@ -55,6 +68,19 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1300968
+    },
+    {
+      "id": "wd-Q138307614",
+      "qid": "Q138307614",
+      "title": "Emperor vs Sarat Chandra",
+      "year": 2026,
+      "released": "2026-10-16",
+      "lang": "bn",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1538861
     },
     {
       "id": "wd-Q124409386",
@@ -131,24 +157,6 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1269325
-    },
-    {
-      "id": "wd-Q141610759",
-      "qid": "Q141610759",
-      "title": "Baththa",
-      "year": 2026,
-      "released": "2026-10-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1515692
     },
     {
       "id": "wd-Q129677718",
@@ -1089,25 +1097,7 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1616166
-    },
-    {
-      "id": "wd-Q138504859",
-      "qid": "Q138504859",
-      "title": "Accused",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-10T18:16:20.548Z"
+  "providersCheckedAt": "2026-12-11T09:17:23.591Z"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:17:23.591Z",
+  "generatedAt": "2026-12-12T22:14:06.512Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -12,7 +12,7 @@
       "released": "2026-12-04",
       "lang": "hi",
       "india": true,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1489396
@@ -31,6 +31,19 @@
       "tmdbId": 1475768
     },
     {
+      "id": "wd-Q124714245",
+      "qid": "Q124714245",
+      "title": "Dune: Part Three",
+      "year": 2026,
+      "released": "2026-12-02",
+      "lang": "en",
+      "india": false,
+      "sitelinks": 39,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1170608
+    },
+    {
       "id": "wd-Q135713425",
       "qid": "Q135713425",
       "title": "Focker-in-Law",
@@ -38,7 +51,7 @@
       "released": "2026-11-25",
       "lang": "en",
       "india": false,
-      "sitelinks": 25,
+      "sitelinks": 26,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1400336
@@ -92,6 +105,10 @@
       "india": true,
       "sitelinks": 21,
       "providers": [
+        {
+          "platformId": "appletv",
+          "kind": "rent"
+        },
         {
           "platformId": "prime",
           "kind": "rent"
@@ -148,7 +165,7 @@
       "released": "2026-10-02",
       "lang": "hi",
       "india": true,
-      "sitelinks": 5,
+      "sitelinks": 6,
       "providers": [
         {
           "platformId": "netflix",
@@ -166,7 +183,7 @@
       "released": "2026-10-01",
       "lang": "es",
       "india": false,
-      "sitelinks": 32,
+      "sitelinks": 33,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1248832
@@ -238,19 +255,6 @@
       "tmdbId": 1263337
     },
     {
-      "id": "wd-Q136524973",
-      "qid": "Q136524973",
-      "title": "I Play Rocky",
-      "year": 2026,
-      "released": "2026-09-12",
-      "lang": "en",
-      "india": false,
-      "sitelinks": 25,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1286656
-    },
-    {
       "id": "wd-Q140897986",
       "qid": "Q140897986",
       "title": "Dorothy",
@@ -307,7 +311,7 @@
       "released": "2026-09-06",
       "lang": "en",
       "india": false,
-      "sitelinks": 29,
+      "sitelinks": 30,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1765072
@@ -1068,24 +1072,6 @@
       "tmdbId": 868668
     },
     {
-      "id": "wd-Q136759525",
-      "qid": "Q136759525",
-      "title": "Chatha Pacha: The Ring of Rowdies",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "ml",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1439594
-    },
-    {
       "id": "wd-Q137805148",
       "qid": "Q137805148",
       "title": "Not a Hero",
@@ -1097,7 +1083,25 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1616166
+    },
+    {
+      "id": "wd-Q138504859",
+      "qid": "Q138504859",
+      "title": "Accused",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-11T09:17:23.591Z"
+  "providersCheckedAt": "2026-12-12T22:14:06.512Z"
 }

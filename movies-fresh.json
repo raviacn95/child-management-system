@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:14:06.512Z",
+  "generatedAt": "2026-12-14T05:41:15.409Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -253,6 +253,19 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1263337
+    },
+    {
+      "id": "wd-Q136524973",
+      "qid": "Q136524973",
+      "title": "I Play Rocky",
+      "year": 2026,
+      "released": "2026-09-12",
+      "lang": "en",
+      "india": false,
+      "sitelinks": 26,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1286656
     },
     {
       "id": "wd-Q140897986",
@@ -570,19 +583,6 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 847742
-    },
-    {
-      "id": "wd-Q134548431",
-      "qid": "Q134548431",
-      "title": "La bola negra",
-      "year": 2026,
-      "released": "2026-05-21",
-      "lang": "es",
-      "india": false,
-      "sitelinks": 25,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1422041
     },
     {
       "id": "wd-Q112040381",
@@ -1085,12 +1085,12 @@
       "tmdbId": 1616166
     },
     {
-      "id": "wd-Q138504859",
-      "qid": "Q138504859",
-      "title": "Accused",
+      "id": "wd-Q136759525",
+      "qid": "Q136759525",
+      "title": "Chatha Pacha: The Ring of Rowdies",
       "year": 2026,
       "released": "2026-01-01",
-      "lang": "hi",
+      "lang": "ml",
       "india": true,
       "sitelinks": 3,
       "providers": [
@@ -1100,8 +1100,8 @@
         }
       ],
       "providersSource": "tmdb",
-      "tmdbId": 1389149
+      "tmdbId": 1439594
     }
   ],
-  "providersCheckedAt": "2026-12-12T22:14:06.512Z"
+  "providersCheckedAt": "2026-12-14T05:41:15.409Z"
 }

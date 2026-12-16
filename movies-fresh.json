@@ -1,9 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:49:56.695Z",
+  "generatedAt": "2026-12-16T21:05:59.131Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
+    {
+      "id": "wd-Q113244839",
+      "qid": "Q113244839",
+      "title": "Avengers: Doomsday",
+      "year": 2026,
+      "released": "2026-12-14",
+      "lang": "en",
+      "india": false,
+      "sitelinks": 53,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1003596
+    },
     {
       "id": "wd-Q140471519",
       "qid": "Q140471519",
@@ -64,7 +77,7 @@
       "released": "2026-11-08",
       "lang": "hi",
       "india": true,
-      "sitelinks": 20,
+      "sitelinks": 21,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 656908
@@ -163,24 +176,6 @@
       "tmdbId": 1269325
     },
     {
-      "id": "wd-Q141610759",
-      "qid": "Q141610759",
-      "title": "Baththa",
-      "year": 2026,
-      "released": "2026-10-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1515692
-    },
-    {
       "id": "wd-Q129677718",
       "qid": "Q129677718",
       "title": "Digger",
@@ -192,28 +187,6 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1248832
-    },
-    {
-      "id": "wd-Q131523413",
-      "qid": "Q131523413",
-      "title": "Verity",
-      "year": 2026,
-      "released": "2026-10-01",
-      "lang": "en",
-      "india": false,
-      "sitelinks": 25,
-      "providers": [
-        {
-          "platformId": "appletv",
-          "kind": "rent"
-        },
-        {
-          "platformId": "prime",
-          "kind": "rent"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1283515
     },
     {
       "id": "wd-Q131102878",
@@ -1077,6 +1050,19 @@
       "tmdbId": 868668
     },
     {
+      "id": "wd-Q137805148",
+      "qid": "Q137805148",
+      "title": "Not a Hero",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1616166
+    },
+    {
       "id": "wd-Q136759525",
       "qid": "Q136759525",
       "title": "Chatha Pacha: The Ring of Rowdies",
@@ -1095,18 +1081,23 @@
       "tmdbId": 1439594
     },
     {
-      "id": "wd-Q137805148",
-      "qid": "Q137805148",
-      "title": "Not a Hero",
+      "id": "wd-Q138504859",
+      "qid": "Q138504859",
+      "title": "Accused",
       "year": 2026,
       "released": "2026-01-01",
       "lang": "hi",
       "india": true,
       "sitelinks": 3,
-      "providers": [],
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
       "providersSource": "tmdb",
-      "tmdbId": 1616166
+      "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-15T01:49:56.695Z"
+  "providersCheckedAt": "2026-12-16T21:05:59.131Z"
 }

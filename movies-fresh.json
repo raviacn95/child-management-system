@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T09:54:17.151Z",
+  "generatedAt": "2026-12-17T22:07:19.784Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -25,7 +25,7 @@
       "released": "2026-12-04",
       "lang": "hi",
       "india": true,
-      "sitelinks": 6,
+      "sitelinks": 7,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1489396
@@ -94,19 +94,6 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1300968
-    },
-    {
-      "id": "wd-Q138307614",
-      "qid": "Q138307614",
-      "title": "Emperor vs Sarat Chandra",
-      "year": 2026,
-      "released": "2026-10-16",
-      "lang": "bn",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1538861
     },
     {
       "id": "wd-Q124409386",
@@ -1092,7 +1079,25 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1616166
+    },
+    {
+      "id": "wd-Q138504859",
+      "qid": "Q138504859",
+      "title": "Accused",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-17T09:54:17.151Z"
+  "providersCheckedAt": "2026-12-17T22:07:19.784Z"
 }

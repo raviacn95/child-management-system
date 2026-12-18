@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T22:07:19.784Z",
+  "generatedAt": "2026-12-18T05:26:37.752Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -94,6 +94,19 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1300968
+    },
+    {
+      "id": "wd-Q138307614",
+      "qid": "Q138307614",
+      "title": "Emperor vs Sarat Chandra",
+      "year": 2026,
+      "released": "2026-10-16",
+      "lang": "bn",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1538861
     },
     {
       "id": "wd-Q124409386",
@@ -1014,24 +1027,6 @@
       }
     },
     {
-      "id": "wd-Q116701310",
-      "qid": "Q116701310",
-      "title": "Lakadbaggha 1/2 Movie",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "appletv",
-          "kind": "rent"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1069567
-    },
-    {
       "id": "wd-Q120188867",
       "qid": "Q120188867",
       "title": "Ustaad Bhagat Singh",
@@ -1050,35 +1045,22 @@
       "tmdbId": 868668
     },
     {
-      "id": "wd-Q136759525",
-      "qid": "Q136759525",
-      "title": "Chatha Pacha: The Ring of Rowdies",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "ml",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1439594
-    },
-    {
-      "id": "wd-Q137805148",
-      "qid": "Q137805148",
-      "title": "Not a Hero",
+      "id": "wd-Q116701310",
+      "qid": "Q116701310",
+      "title": "Lakadbaggha 1/2 Movie",
       "year": 2026,
       "released": "2026-01-01",
       "lang": "hi",
       "india": true,
       "sitelinks": 3,
-      "providers": [],
+      "providers": [
+        {
+          "platformId": "appletv",
+          "kind": "rent"
+        }
+      ],
       "providersSource": "tmdb",
-      "tmdbId": 1616166
+      "tmdbId": 1069567
     },
     {
       "id": "wd-Q138504859",
@@ -1097,7 +1079,25 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1389149
+    },
+    {
+      "id": "wd-Q136759525",
+      "qid": "Q136759525",
+      "title": "Chatha Pacha: The Ring of Rowdies",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "ml",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1439594
     }
   ],
-  "providersCheckedAt": "2026-12-17T22:07:19.784Z"
+  "providersCheckedAt": "2026-12-18T05:26:37.752Z"
 }

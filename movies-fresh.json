@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:49:43.152Z",
+  "generatedAt": "2026-12-18T19:46:31.454Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -78,7 +78,12 @@
       "lang": "hi",
       "india": true,
       "sitelinks": 21,
-      "providers": [],
+      "providers": [
+        {
+          "platformId": "hotstar",
+          "kind": "ads"
+        }
+      ],
       "providersSource": "tmdb",
       "tmdbId": 656908
     },
@@ -1094,5 +1099,5 @@
       "tmdbId": 1616166
     }
   ],
-  "providersCheckedAt": "2026-12-18T12:49:43.152Z"
+  "providersCheckedAt": "2026-12-18T19:46:31.454Z"
 }

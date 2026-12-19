@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T19:46:31.454Z",
+  "generatedAt": "2026-12-19T09:15:41.771Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -12,7 +12,7 @@
       "released": "2026-12-14",
       "lang": "en",
       "india": false,
-      "sitelinks": 53,
+      "sitelinks": 55,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1003596
@@ -258,7 +258,7 @@
       "released": "2026-09-12",
       "lang": "en",
       "india": false,
-      "sitelinks": 26,
+      "sitelinks": 27,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1286656
@@ -1099,5 +1099,5 @@
       "tmdbId": 1616166
     }
   ],
-  "providersCheckedAt": "2026-12-18T19:46:31.454Z"
+  "providersCheckedAt": "2026-12-19T09:15:41.771Z"
 }

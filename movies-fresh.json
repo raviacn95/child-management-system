@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:24:35.771Z",
+  "generatedAt": "2026-12-21T10:39:19.144Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -64,7 +64,7 @@
       "released": "2026-11-08",
       "lang": "hi",
       "india": true,
-      "sitelinks": 22,
+      "sitelinks": 23,
       "providers": [
         {
           "platformId": "hotstar",
@@ -86,6 +86,24 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1300968
+    },
+    {
+      "id": "wd-Q140694628",
+      "qid": "Q140694628",
+      "title": "Prahaar: The Ujjwal Nikam Story",
+      "year": 2026,
+      "released": "2026-10-16",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 4,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1081010
     },
     {
       "id": "wd-Q138307614",
@@ -936,24 +954,6 @@
       "tmdbId": 1236153
     },
     {
-      "id": "wd-Q136558776",
-      "qid": "Q136558776",
-      "title": "One Two Cha Cha Chaa",
-      "year": 2026,
-      "released": "2026-01-16",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "hotstar",
-          "kind": "ads"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1617536
-    },
-    {
       "id": "wd-Q131189949",
       "qid": "Q131189949",
       "title": "The Rip",
@@ -1068,24 +1068,6 @@
       "tmdbId": 868668
     },
     {
-      "id": "wd-Q136759525",
-      "qid": "Q136759525",
-      "title": "Chatha Pacha: The Ring of Rowdies",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "ml",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1439594
-    },
-    {
       "id": "wd-Q137805148",
       "qid": "Q137805148",
       "title": "Not a Hero",
@@ -1097,7 +1079,25 @@
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1616166
+    },
+    {
+      "id": "wd-Q138504859",
+      "qid": "Q138504859",
+      "title": "Accused",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-21T00:24:35.771Z"
+  "providersCheckedAt": "2026-12-21T10:39:19.144Z"
 }

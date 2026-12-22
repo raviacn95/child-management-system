@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T10:39:19.144Z",
+  "generatedAt": "2026-12-22T02:41:03.904Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -51,7 +51,7 @@
       "released": "2026-12-02",
       "lang": "en",
       "india": false,
-      "sitelinks": 41,
+      "sitelinks": 42,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1170608
@@ -104,19 +104,6 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1081010
-    },
-    {
-      "id": "wd-Q138307614",
-      "qid": "Q138307614",
-      "title": "Emperor vs Sarat Chandra",
-      "year": 2026,
-      "released": "2026-10-16",
-      "lang": "bn",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1538861
     },
     {
       "id": "wd-Q124409386",
@@ -325,7 +312,7 @@
       "released": "2026-09-06",
       "lang": "en",
       "india": false,
-      "sitelinks": 30,
+      "sitelinks": 31,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1765072
@@ -954,6 +941,24 @@
       "tmdbId": 1236153
     },
     {
+      "id": "wd-Q136558776",
+      "qid": "Q136558776",
+      "title": "One Two Cha Cha Chaa",
+      "year": 2026,
+      "released": "2026-01-16",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "hotstar",
+          "kind": "ads"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1617536
+    },
+    {
       "id": "wd-Q131189949",
       "qid": "Q131189949",
       "title": "The Rip",
@@ -1081,12 +1086,12 @@
       "tmdbId": 1616166
     },
     {
-      "id": "wd-Q138504859",
-      "qid": "Q138504859",
-      "title": "Accused",
+      "id": "wd-Q136759525",
+      "qid": "Q136759525",
+      "title": "Chatha Pacha: The Ring of Rowdies",
       "year": 2026,
       "released": "2026-01-01",
-      "lang": "hi",
+      "lang": "ml",
       "india": true,
       "sitelinks": 3,
       "providers": [
@@ -1096,8 +1101,8 @@
         }
       ],
       "providersSource": "tmdb",
-      "tmdbId": 1389149
+      "tmdbId": 1439594
     }
   ],
-  "providersCheckedAt": "2026-12-21T10:39:19.144Z"
+  "providersCheckedAt": "2026-12-22T02:41:03.904Z"
 }

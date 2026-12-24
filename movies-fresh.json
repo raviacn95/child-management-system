@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T01:29:31.882Z",
+  "generatedAt": "2026-12-24T10:26:10.025Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -298,6 +298,24 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1578079
+    },
+    {
+      "id": "wd-Q129255849",
+      "qid": "Q129255849",
+      "title": "Sardar 2",
+      "year": 2026,
+      "released": "2026-09-10",
+      "lang": "ta",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "prime",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1317872
     },
     {
       "id": "wd-Q141168534",
@@ -949,24 +967,6 @@
       "tmdbId": 1236153
     },
     {
-      "id": "wd-Q136558776",
-      "qid": "Q136558776",
-      "title": "One Two Cha Cha Chaa",
-      "year": 2026,
-      "released": "2026-01-16",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "hotstar",
-          "kind": "ads"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1617536
-    },
-    {
       "id": "wd-Q131189949",
       "qid": "Q131189949",
       "title": "The Rip",
@@ -1045,24 +1045,6 @@
       }
     },
     {
-      "id": "wd-Q120188867",
-      "qid": "Q120188867",
-      "title": "Ustaad Bhagat Singh",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 868668
-    },
-    {
       "id": "wd-Q116701310",
       "qid": "Q116701310",
       "title": "Lakadbaggha 1/2 Movie",
@@ -1081,6 +1063,24 @@
       "tmdbId": 1069567
     },
     {
+      "id": "wd-Q120188867",
+      "qid": "Q120188867",
+      "title": "Ustaad Bhagat Singh",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 868668
+    },
+    {
       "id": "wd-Q137805148",
       "qid": "Q137805148",
       "title": "Not a Hero",
@@ -1094,5 +1094,5 @@
       "tmdbId": 1616166
     }
   ],
-  "providersCheckedAt": "2026-12-24T01:29:31.882Z"
+  "providersCheckedAt": "2026-12-24T10:26:10.025Z"
 }

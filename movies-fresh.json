@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T01:20:55.864Z",
+  "generatedAt": "2026-12-25T10:37:51.594Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -117,6 +117,19 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1081010
+    },
+    {
+      "id": "wd-Q138307614",
+      "qid": "Q138307614",
+      "title": "Emperor vs Sarat Chandra",
+      "year": 2026,
+      "released": "2026-10-16",
+      "lang": "bn",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1538861
     },
     {
       "id": "wd-Q124409386",
@@ -1050,24 +1063,6 @@
       }
     },
     {
-      "id": "wd-Q120188867",
-      "qid": "Q120188867",
-      "title": "Ustaad Bhagat Singh",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 868668
-    },
-    {
       "id": "wd-Q116701310",
       "qid": "Q116701310",
       "title": "Lakadbaggha 1/2 Movie",
@@ -1086,12 +1081,12 @@
       "tmdbId": 1069567
     },
     {
-      "id": "wd-Q136759525",
-      "qid": "Q136759525",
-      "title": "Chatha Pacha: The Ring of Rowdies",
+      "id": "wd-Q120188867",
+      "qid": "Q120188867",
+      "title": "Ustaad Bhagat Singh",
       "year": 2026,
       "released": "2026-01-01",
-      "lang": "ml",
+      "lang": "",
       "india": true,
       "sitelinks": 3,
       "providers": [
@@ -1101,8 +1096,8 @@
         }
       ],
       "providersSource": "tmdb",
-      "tmdbId": 1439594
+      "tmdbId": 868668
     }
   ],
-  "providersCheckedAt": "2026-12-25T01:20:55.864Z"
+  "providersCheckedAt": "2026-12-25T10:37:51.594Z"
 }

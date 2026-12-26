@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T18:44:18.450Z",
+  "generatedAt": "2026-12-26T01:12:37.025Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -132,26 +132,17 @@
       "tmdbId": 1081010
     },
     {
-      "id": "wd-Q124409386",
-      "qid": "Q124409386",
-      "title": "Klara and the Sun",
+      "id": "wd-Q138307614",
+      "qid": "Q138307614",
+      "title": "Emperor vs Sarat Chandra",
       "year": 2026,
-      "released": "2026-10-15",
-      "lang": "en",
+      "released": "2026-10-16",
+      "lang": "bn",
       "india": true,
-      "sitelinks": 21,
-      "providers": [
-        {
-          "platformId": "appletv",
-          "kind": "rent"
-        },
-        {
-          "platformId": "prime",
-          "kind": "rent"
-        }
-      ],
+      "sitelinks": 3,
+      "providers": [],
       "providersSource": "tmdb",
-      "tmdbId": 858035
+      "tmdbId": 1538861
     },
     {
       "id": "wd-Q133255153",
@@ -161,7 +152,7 @@
       "released": "2026-10-15",
       "lang": "ta",
       "india": true,
-      "sitelinks": 6,
+      "sitelinks": 7,
       "providers": [
         {
           "platformId": "prime",
@@ -954,24 +945,6 @@
       "tmdbId": 1236153
     },
     {
-      "id": "wd-Q136558776",
-      "qid": "Q136558776",
-      "title": "One Two Cha Cha Chaa",
-      "year": 2026,
-      "released": "2026-01-16",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "hotstar",
-          "kind": "ads"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1617536
-    },
-    {
       "id": "wd-Q131189949",
       "qid": "Q131189949",
       "title": "The Rip",
@@ -1086,6 +1059,24 @@
       "tmdbId": 868668
     },
     {
+      "id": "wd-Q138504859",
+      "qid": "Q138504859",
+      "title": "Accused",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1389149
+    },
+    {
       "id": "wd-Q137805148",
       "qid": "Q137805148",
       "title": "Not a Hero",
@@ -1099,5 +1090,5 @@
       "tmdbId": 1616166
     }
   ],
-  "providersCheckedAt": "2026-12-25T18:44:18.450Z"
+  "providersCheckedAt": "2026-12-26T01:12:37.025Z"
 }

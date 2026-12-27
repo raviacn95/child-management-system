@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:21:38.549Z",
+  "generatedAt": "2026-12-27T19:49:15.295Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -64,7 +64,7 @@
       "released": "2026-12-02",
       "lang": "en",
       "india": false,
-      "sitelinks": 43,
+      "sitelinks": 44,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1170608
@@ -148,19 +148,6 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1081010
-    },
-    {
-      "id": "wd-Q138307614",
-      "qid": "Q138307614",
-      "title": "Emperor vs Sarat Chandra",
-      "year": 2026,
-      "released": "2026-10-16",
-      "lang": "bn",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1538861
     },
     {
       "id": "wd-Q133255153",
@@ -966,6 +953,24 @@
       }
     },
     {
+      "id": "wd-Q136558776",
+      "qid": "Q136558776",
+      "title": "One Two Cha Cha Chaa",
+      "year": 2026,
+      "released": "2026-01-16",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "hotstar",
+          "kind": "ads"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1617536
+    },
+    {
       "id": "wd-Q131189949",
       "qid": "Q131189949",
       "title": "The Rip",
@@ -1044,24 +1049,6 @@
       }
     },
     {
-      "id": "wd-Q120188867",
-      "qid": "Q120188867",
-      "title": "Ustaad Bhagat Singh",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 868668
-    },
-    {
       "id": "wd-Q116701310",
       "qid": "Q116701310",
       "title": "Lakadbaggha 1/2 Movie",
@@ -1080,12 +1067,12 @@
       "tmdbId": 1069567
     },
     {
-      "id": "wd-Q138504859",
-      "qid": "Q138504859",
-      "title": "Accused",
+      "id": "wd-Q120188867",
+      "qid": "Q120188867",
+      "title": "Ustaad Bhagat Singh",
       "year": 2026,
       "released": "2026-01-01",
-      "lang": "hi",
+      "lang": "",
       "india": true,
       "sitelinks": 3,
       "providers": [
@@ -1095,8 +1082,21 @@
         }
       ],
       "providersSource": "tmdb",
-      "tmdbId": 1389149
+      "tmdbId": 868668
+    },
+    {
+      "id": "wd-Q137805148",
+      "qid": "Q137805148",
+      "title": "Not a Hero",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1616166
     }
   ],
-  "providersCheckedAt": "2026-12-27T13:21:38.549Z"
+  "providersCheckedAt": "2026-12-27T19:49:15.295Z"
 }

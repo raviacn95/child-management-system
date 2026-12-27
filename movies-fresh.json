@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:48:57.761Z",
+  "generatedAt": "2026-12-27T13:21:38.549Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -101,6 +101,24 @@
       "tmdbId": 656908
     },
     {
+      "id": "wd-Q133126053",
+      "qid": "Q133126053",
+      "title": "Mookuthi Amman 2",
+      "year": 2026,
+      "released": "2026-11-06",
+      "lang": "",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "hotstar",
+          "kind": "ads"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1327835
+    },
+    {
       "id": "wd-Q126390739",
       "qid": "Q126390739",
       "title": "The Hunger Games: Sunrise on the Reaping",
@@ -130,6 +148,19 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1081010
+    },
+    {
+      "id": "wd-Q138307614",
+      "qid": "Q138307614",
+      "title": "Emperor vs Sarat Chandra",
+      "year": 2026,
+      "released": "2026-10-16",
+      "lang": "bn",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [],
+      "providersSource": "tmdb",
+      "tmdbId": 1538861
     },
     {
       "id": "wd-Q133255153",
@@ -935,24 +966,6 @@
       }
     },
     {
-      "id": "wd-Q136558776",
-      "qid": "Q136558776",
-      "title": "One Two Cha Cha Chaa",
-      "year": 2026,
-      "released": "2026-01-16",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "hotstar",
-          "kind": "ads"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1617536
-    },
-    {
       "id": "wd-Q131189949",
       "qid": "Q131189949",
       "title": "The Rip",
@@ -1031,24 +1044,6 @@
       }
     },
     {
-      "id": "wd-Q116701310",
-      "qid": "Q116701310",
-      "title": "Lakadbaggha 1/2 Movie",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "appletv",
-          "kind": "rent"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1069567
-    },
-    {
       "id": "wd-Q120188867",
       "qid": "Q120188867",
       "title": "Ustaad Bhagat Singh",
@@ -1067,22 +1062,22 @@
       "tmdbId": 868668
     },
     {
-      "id": "wd-Q136759525",
-      "qid": "Q136759525",
-      "title": "Chatha Pacha: The Ring of Rowdies",
+      "id": "wd-Q116701310",
+      "qid": "Q116701310",
+      "title": "Lakadbaggha 1/2 Movie",
       "year": 2026,
       "released": "2026-01-01",
-      "lang": "ml",
+      "lang": "hi",
       "india": true,
       "sitelinks": 3,
       "providers": [
         {
-          "platformId": "netflix",
-          "kind": "stream"
+          "platformId": "appletv",
+          "kind": "rent"
         }
       ],
       "providersSource": "tmdb",
-      "tmdbId": 1439594
+      "tmdbId": 1069567
     },
     {
       "id": "wd-Q138504859",
@@ -1103,5 +1098,5 @@
       "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-27T05:48:57.761Z"
+  "providersCheckedAt": "2026-12-27T13:21:38.549Z"
 }

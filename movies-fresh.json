@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T21:52:17.830Z",
+  "generatedAt": "2026-12-27T05:48:57.761Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -316,7 +316,7 @@
       "released": "2026-09-06",
       "lang": "en",
       "india": false,
-      "sitelinks": 31,
+      "sitelinks": 32,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1765072
@@ -935,6 +935,24 @@
       }
     },
     {
+      "id": "wd-Q136558776",
+      "qid": "Q136558776",
+      "title": "One Two Cha Cha Chaa",
+      "year": 2026,
+      "released": "2026-01-16",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "hotstar",
+          "kind": "ads"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1617536
+    },
+    {
       "id": "wd-Q131189949",
       "qid": "Q131189949",
       "title": "The Rip",
@@ -1067,19 +1085,6 @@
       "tmdbId": 1439594
     },
     {
-      "id": "wd-Q137805148",
-      "qid": "Q137805148",
-      "title": "Not a Hero",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [],
-      "providersSource": "tmdb",
-      "tmdbId": 1616166
-    },
-    {
       "id": "wd-Q138504859",
       "qid": "Q138504859",
       "title": "Accused",
@@ -1098,5 +1103,5 @@
       "tmdbId": 1389149
     }
   ],
-  "providersCheckedAt": "2026-12-26T21:52:17.830Z"
+  "providersCheckedAt": "2026-12-27T05:48:57.761Z"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:41:21.877Z",
+  "generatedAt": "2026-12-30T17:01:41.678Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -25,7 +25,7 @@
       "released": "2026-12-14",
       "lang": "en",
       "india": false,
-      "sitelinks": 55,
+      "sitelinks": 56,
       "providers": [],
       "providersSource": "tmdb",
       "tmdbId": 1003596
@@ -665,6 +665,24 @@
       "tmdbId": 1301421
     },
     {
+      "id": "wd-Q139496302",
+      "qid": "Q139496302",
+      "title": "Kara",
+      "year": 2026,
+      "released": "2026-04-30",
+      "lang": "ta",
+      "india": true,
+      "sitelinks": 5,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1433117
+    },
+    {
       "id": "wd-Q121302107",
       "qid": "Q121302107",
       "title": "KD: The Devil",
@@ -681,24 +699,6 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 1103473
-    },
-    {
-      "id": "wd-Q139496302",
-      "qid": "Q139496302",
-      "title": "Kara",
-      "year": 2026,
-      "released": "2026-04-30",
-      "lang": "ta",
-      "india": true,
-      "sitelinks": 4,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1433117
     },
     {
       "id": "wd-Q117830073",
@@ -1049,24 +1049,6 @@
       }
     },
     {
-      "id": "wd-Q116701310",
-      "qid": "Q116701310",
-      "title": "Lakadbaggha 1/2 Movie",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "hi",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "appletv",
-          "kind": "rent"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 1069567
-    },
-    {
       "id": "wd-Q120188867",
       "qid": "Q120188867",
       "title": "Ustaad Bhagat Singh",
@@ -1083,6 +1065,24 @@
       ],
       "providersSource": "tmdb",
       "tmdbId": 868668
+    },
+    {
+      "id": "wd-Q116701310",
+      "qid": "Q116701310",
+      "title": "Lakadbaggha 1/2 Movie",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "hi",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "appletv",
+          "kind": "rent"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 1069567
     },
     {
       "id": "wd-Q136759525",
@@ -1103,5 +1103,5 @@
       "tmdbId": 1439594
     }
   ],
-  "providersCheckedAt": "2026-12-29T23:41:21.877Z"
+  "providersCheckedAt": "2026-12-30T17:01:41.678Z"
 }

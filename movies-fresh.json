@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T23:39:00.644Z",
+  "generatedAt": "2026-12-31T06:25:55.617Z",
   "year": 2026,
   "source": "Wikidata (CC0) — films released this year, ranked by Wikipedia coverage; streaming data: JustWatch via TMDB",
   "titles": [
@@ -1049,24 +1049,6 @@
       }
     },
     {
-      "id": "wd-Q120188867",
-      "qid": "Q120188867",
-      "title": "Ustaad Bhagat Singh",
-      "year": 2026,
-      "released": "2026-01-01",
-      "lang": "",
-      "india": true,
-      "sitelinks": 3,
-      "providers": [
-        {
-          "platformId": "netflix",
-          "kind": "stream"
-        }
-      ],
-      "providersSource": "tmdb",
-      "tmdbId": 868668
-    },
-    {
       "id": "wd-Q116701310",
       "qid": "Q116701310",
       "title": "Lakadbaggha 1/2 Movie",
@@ -1085,6 +1067,24 @@
       "tmdbId": 1069567
     },
     {
+      "id": "wd-Q120188867",
+      "qid": "Q120188867",
+      "title": "Ustaad Bhagat Singh",
+      "year": 2026,
+      "released": "2026-01-01",
+      "lang": "",
+      "india": true,
+      "sitelinks": 3,
+      "providers": [
+        {
+          "platformId": "netflix",
+          "kind": "stream"
+        }
+      ],
+      "providersSource": "tmdb",
+      "tmdbId": 868668
+    },
+    {
       "id": "wd-Q137805148",
       "qid": "Q137805148",
       "title": "Not a Hero",
@@ -1098,5 +1098,5 @@
       "tmdbId": 1616166
     }
   ],
-  "providersCheckedAt": "2026-12-30T23:39:00.644Z"
+  "providersCheckedAt": "2026-12-31T06:25:55.617Z"
 }
